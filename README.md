@@ -1,5 +1,7 @@
 # Docker-Nagios
 
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Soutenir-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/sirterrific)
+
 Docker image for Nagios
 
 Build Status: [![build-test](https://github.com/SirTerrific/Docker-Nagios/actions/workflows/build.yml/badge.svg)](https://github.com/SirTerrific/Docker-Nagios/actions/workflows/build.yml)
