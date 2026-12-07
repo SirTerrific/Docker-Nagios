@@ -1,6 +1,6 @@
 # Docker-Nagios
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Soutenir-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/sirterrific)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Soutenir-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/sirterrific) ![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04%20LTS-E95420?logo=ubuntu&logoColor=white) [![Last commit](https://img.shields.io/github/last-commit/SirTerrific/Docker-Nagios)](https://github.com/SirTerrific/Docker-Nagios/commits)
 
 Docker image for Nagios
 
